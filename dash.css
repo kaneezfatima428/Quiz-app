@@ -1,0 +1,38 @@
+#quizdiv {
+    
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    padding: 30px;
+    max-width: 700px;
+    margin: 0 auto; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+
+.option-container {
+    display: block;
+    margin: 12px 0;
+    padding: 15px;
+    border: 1px solid #eeeeee;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+.option-container:hover {
+    background-color: #f1f1f1;
+    border-color: #ccc;
+}
+
+
+.question {
+    color: #333;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+
+.text-center .btn {
+    margin: 0 5px;
+}
